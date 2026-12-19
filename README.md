@@ -11,6 +11,17 @@ A modular, event-driven competitive PvP engine for **PocketMine-MP 5** inspired 
 > Verified on **Axolotl-PM 5.51.2** (Minecraft Bedrock **v26.60**, protocol **2225**, **PHP 8.4.28**).
 
 ---
+## Preview
+
+Screenshots captured in Minecraft Bedrock using the companion **HeliumPlusUI (`v1.0.4`)** monochrome JSON UI resource pack:
+
+| Unranked Duels | Player Statistics |
+| :---: | :---: |
+| ![Unranked Duels 3-column voxel mode selector](r/duels.jpg) | ![Player statistics summary and navigation menu](r/statistics.jpg) |
+| **Settings** | **Helium+ Admin Panel** |
+| ![Monochrome player settings toggles](r/settings.jpg) | ![Form-driven Helium+ administration menu](r/admin.jpg) |
+
+---
 
 ## Contents
 
@@ -30,19 +41,6 @@ A modular, event-driven competitive PvP engine for **PocketMine-MP 5** inspired 
 - [Troubleshooting](#troubleshooting)
 
 ---
-
-## Preview
-
-Screenshots captured in Minecraft Bedrock using the companion **HeliumPlusUI (`v1.0.4`)** monochrome JSON UI resource pack:
-
-| Unranked Duels | Player Statistics |
-| :---: | :---: |
-| ![Unranked Duels 3-column voxel mode selector](r/duels.jpg) | ![Player statistics summary and navigation menu](r/statistics.jpg) |
-| **Settings** | **Helium+ Admin Panel** |
-| ![Monochrome player settings toggles](r/settings.jpg) | ![Form-driven Helium+ administration menu](r/admin.jpg) |
-
----
-
 ## Features
 
 - **Competitive Duel Engine** — Ranked & unranked queues, direct duel requests, private matches, expanding ELO matchmaking ranges, rematch offers, reconnect grace periods, draw detection, match history, and an enforced state machine (`WAITING` → `STARTING` → `PLAYING` → `ENDING` → `CLEANUP` → `CLOSED`).
