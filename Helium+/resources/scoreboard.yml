@@ -1,0 +1,79 @@
+# Helium+ Scoreboard Configuration
+# Update interval in ticks (10 = twice per second). Only changed lines are sent to each client.
+enabled: true
+objective-name: "heliumplus"
+update-interval-ticks: 10
+
+states:
+  lobby:
+    title: "§l§fHELIUM§7+"
+    lines:
+      - ""
+      - "§7Online: §f{online}"
+      - "§7In Queue: §f{in_queue}"
+      - "§7In Match: §f{in_match}"
+      - ""
+      - "§7Kills: §f{kills}"
+      - "§7Wins: §f{wins}"
+      - "§7ELO: §f{elo}"
+
+  queue:
+    title: "§l§fHELIUM§7+"
+    lines:
+      - ""
+      - "§7Mode: §f{kit}"
+      - "§7Queue: §f{queue_type}"
+      - "§7Waiting: §f{wait_time}"
+      - ""
+      - "§7Searching for opponent..."
+
+  duel:
+    title: "§l§fHELIUM§7+"
+    lines:
+      - ""
+      - "§7Opponent: §f{opponent}"
+      - "§7Duration: §f{duration}"
+      - ""
+      - "§7Your Ping: §f{ping}ms"
+      - "§7Opponent Ping: §f{opponent_ping}ms"
+      - ""
+      - "§7Combo: §f{combo}"
+
+  boxing:
+    title: "§l§fHELIUM§7+"
+    lines:
+      - ""
+      - "§7Your Hits: §f{hits}"
+      - "§7Opponent Hits: §f{opponent_hits}"
+      - ""
+      - "§7Combo: §f{combo}"
+
+  bridge:
+    title: "§l§fHELIUM§7+"
+    lines:
+      - ""
+      - "§7Your Score: §f{score}/{score_limit}"
+      - "§7Opponent Score: §f{opponent_score}/{score_limit}"
+      - ""
+      - "§7Duration: §f{duration}"
+      - "§7Ping: §f{ping}ms"
+
+  ffa:
+    title: "§l§fHELIUM§7+"
+    lines:
+      - ""
+      - "§7Kills: §f{ffa_kills}"
+      - "§7Deaths: §f{ffa_deaths}"
+      - "§7KDR: §f{ffa_kdr}"
+      - ""
+      - "§7Killstreak: §f{ffa_killstreak}"
+
+  spectating:
+    title: "§l§fHELIUM§7+"
+    lines:
+      - ""
+      - "§7Spectating: §f{kit}"
+      - "§7Match: §f{match_players}"
+      - "§7Duration: §f{duration}"
+      - ""
+      - "§7Use /leave to exit"

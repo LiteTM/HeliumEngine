@@ -1,0 +1,111 @@
+name: HeliumPlus
+main: HeliumPlus\HeliumPlus
+version: 1.0.3
+api: [5.0.0]
+load: POSTWORLD
+author: Helium+
+description: Competitive PvP engine for PocketMine-MP 5 inspired by classic competitive arena servers.
+extensions:
+  Core: ">=8.1"
+  yaml: "*"
+
+permissions:
+  heliumplus.command.spawn:
+    description: Return to the lobby spawn
+    default: true
+  heliumplus.command.duel:
+    description: Send duel requests to other players
+    default: true
+  heliumplus.command.accept:
+    description: Accept incoming duel requests
+    default: true
+  heliumplus.command.deny:
+    description: Deny incoming duel requests
+    default: true
+  heliumplus.command.queue:
+    description: Join or inspect matchmaking queues
+    default: true
+  heliumplus.command.leave:
+    description: Leave the current queue, FFA arena, duel, or spectating session
+    default: true
+  heliumplus.command.ffa:
+    description: Open the FFA menu or join an FFA arena
+    default: true
+  heliumplus.command.stats:
+    description: View player statistics
+    default: true
+  heliumplus.command.settings:
+    description: Open personal Helium+ settings
+    default: true
+  heliumplus.command.leaderboard:
+    description: View competitive leaderboards
+    default: true
+  heliumplus.command.spectate:
+    description: Spectate active duel matches
+    default: true
+  heliumplus.command.rematch:
+    description: Request or accept a rematch after a duel
+    default: true
+  heliumplus.command.party:
+    description: Create and manage parties
+    default: true
+  heliumplus.command.msg:
+    description: Send private messages to players
+    default: true
+  heliumplus.command.reply:
+    description: Reply to the last private message
+    default: true
+  heliumplus.command.ping:
+    description: Check your or another player's ping
+    default: true
+  heliumplus.command.elo:
+    description: View ELO ratings and ranked divisions
+    default: true
+  heliumplus.command.block:
+    description: Block or unblock players from invites and private messages
+    default: true
+  heliumplus.command.helium:
+    description: Access the /helium administration command
+    default: op
+  heliumplus.command.staff:
+    description: Toggle Helium+ Staff Mode
+    default: op
+  heliumplus.staff.freeze:
+    description: Freeze or unfreeze players
+    default: op
+  heliumplus.admin:
+    description: Full Helium+ administrative access
+    default: op
+  heliumplus.admin.arena:
+    description: Create, edit, and delete arenas
+    default: op
+  heliumplus.admin.kit:
+    description: Create and edit kits
+    default: op
+  heliumplus.admin.ffa:
+    description: Configure FFA arenas
+    default: op
+  heliumplus.admin.lobby:
+    description: Configure lobby spawn coordinates and settings
+    default: op
+  heliumplus.admin.player:
+    description: Manage player data files and resets
+    default: op
+  heliumplus.admin.elo:
+    description: Adjust player ELO ratings
+    default: op
+  heliumplus.admin.season:
+    description: Manage ranked seasons and resets
+    default: op
+  heliumplus.admin.reload:
+    description: Reload Helium+ configuration files
+    default: op
+  heliumplus.admin.debug:
+    description: View Helium+ engine debug information
+    default: op
+  heliumplus.admin.maintenance:
+    description: Toggle maintenance mode
+    default: op
+  heliumplus.maintenance.bypass:
+    description: Bypass Helium+ maintenance mode restrictions
+    default: op

@@ -1,0 +1,6 @@
+# Helium+ Arenas Configuration
+# Configure arenas in game using /helium arena create <id> [duel|ffa|sumo|bridge]
+# Arena world files are NEVER deleted or overwritten during match cleanup.
+# Tracked block restoration reverts only blocks changed during a match.
+
+arenas: {}

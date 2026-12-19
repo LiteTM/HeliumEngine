@@ -1,0 +1,28 @@
+# Helium+ Default Player Preferences
+defaults:
+  scoreboard-visibility: true
+  player-visibility: true
+  duel-requests: true
+  party-invitations: true
+  private-messages: true
+  kill-messages: true
+  match-notifications: true
+  cps-display: true
+  combo-display: true
+  sound-effects: true
+  auto-requeue: false
+  rematch-requests: true
+
+labels:
+  scoreboard-visibility: "Scoreboard Visibility"
+  player-visibility: "Player Visibility"
+  duel-requests: "Duel Requests"
+  party-invitations: "Party Invitations"
+  private-messages: "Private Messages"
+  kill-messages: "Kill Messages"
+  match-notifications: "Match Notifications"
+  cps-display: "CPS Display"
+  combo-display: "Combo Display"
+  sound-effects: "Sound Effects"
+  auto-requeue: "Automatic Requeue"
+  rematch-requests: "Rematch Requests"

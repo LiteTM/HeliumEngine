@@ -1,0 +1,81 @@
+# Helium+ Ranked System & Divisions Configuration
+starting-elo: 1000
+min-elo: 100
+max-elo: 3500
+
+k-factor:
+  default: 32
+  placement: 48
+  high-elo-threshold: 1800
+  high-elo: 20
+
+placement-matches: 5
+min-elo-change: 1
+max-elo-change: 64
+
+# Global ELO calculation: "average_played" | "average_all" | "peak_weighted"
+global-elo-mode: "average_played"
+
+season:
+  current: 1
+  started-at: "2026-12-19"
+  soft-reset-ratio: 0.5
+  rewards:
+    helium:
+      label: "Helium Division Reward"
+      commands: []
+    master:
+      label: "Master Division Reward"
+      commands: []
+    diamond:
+      label: "Diamond Division Reward"
+      commands: []
+    platinum:
+      label: "Platinum Division Reward"
+      commands: []
+    gold:
+      label: "Gold Division Reward"
+      commands: []
+    silver:
+      label: "Silver Division Reward"
+      commands: []
+    bronze:
+      label: "Bronze Division Reward"
+      commands: []
+    iron:
+      label: "Iron Division Reward"
+      commands: []
+
+divisions:
+  - id: "iron"
+    name: "Iron"
+    min-elo: 0
+    color: "§8"
+  - id: "bronze"
+    name: "Bronze"
+    min-elo: 900
+    color: "§7"
+  - id: "silver"
+    name: "Silver"
+    min-elo: 1050
+    color: "§7"
+  - id: "gold"
+    name: "Gold"
+    min-elo: 1200
+    color: "§f"
+  - id: "platinum"
+    name: "Platinum"
+    min-elo: 1350
+    color: "§f"
+  - id: "diamond"
+    name: "Diamond"
+    min-elo: 1550
+    color: "§l§f"
+  - id: "master"
+    name: "Master"
+    min-elo: 1800
+    color: "§l§f"
+  - id: "helium"
+    name: "Helium"
+    min-elo: 2100
+    color: "§l§f"

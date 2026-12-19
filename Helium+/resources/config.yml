@@ -1,0 +1,91 @@
+# Helium+ Core Configuration
+config-version: 1
+
+branding:
+  name: "Helium+"
+  prefix: "§8[§l§fHelium§7+§r§8] §7"
+
+lobby:
+  world: "world"
+  spawn:
+    x: 0.5
+    y: 65.0
+    z: 0.5
+    yaw: 0.0
+    pitch: 0.0
+  void-y: 0.0
+  disable-pvp: true
+  disable-hunger: true
+  disable-fall-damage: true
+  disable-item-drop: true
+  disable-inventory-modification: true
+  disable-block-place: true
+  disable-block-break: true
+  double-jump:
+    enabled: true
+    horizontal-velocity: 1.15
+    vertical-velocity: 0.65
+    cooldown-ms: 1500
+    sound: "mob.enderdragon.flap"
+
+maintenance:
+  enabled: false
+  message: "§7Helium+ is currently in maintenance mode. Competitive queues are temporarily paused."
+
+storage:
+  players-folder: "players"
+  autosave-interval-seconds: 120
+  data-version: 2
+
+matchmaking:
+  initial-elo-range: 100
+  range-expansion-step: 50
+  range-expansion-interval-seconds: 5
+  max-elo-range: 1000
+  unranked-wait-ignore-elo: true
+  tick-interval-ticks: 20
+
+duel:
+  countdown-seconds: 5
+  default-duration-seconds: 300
+  ending-duration-seconds: 4
+  cleanup-duration-seconds: 1
+  request-expire-seconds: 45
+  rematch-expire-seconds: 30
+  reconnect-grace-seconds: 15
+  enderpearl-cooldown-seconds: 12
+  soup-heal-amount: 7.0
+  default-draw-on-timeout: true
+  private-match-default-ranked: false
+  max-match-history: 25
+  block-restore-per-tick: 250
+
+ffa:
+  combat-tag-seconds: 15
+  spawn-protection-seconds: 3
+  kill-heal-amount: 20.0
+  refill-kit-on-kill: true
+  combat-log-death-penalty: true
+  item-despawn-seconds: 8
+  cleanup-interval-seconds: 30
+  kill-reward-elo: 0
+  kill-reward-commands: []
+  void-y: 0.0
+
+party:
+  max-size: 8
+  invite-expire-seconds: 60
+
+combat:
+  cps-window-ms: 1000
+  combo-reset-ms: 3500
+  actionbar-update-ticks: 10
+  max-reasonable-reach: 6.0
+
+chat:
+  format-enabled: false
+  format: "§8[§f{division}§8] §7{player}§8: §f{message}"
+
+leaderboard:
+  cache-seconds: 30
+  page-size: 10
